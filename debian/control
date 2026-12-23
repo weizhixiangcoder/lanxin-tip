@@ -1,0 +1,18 @@
+Source: lanxin-tip
+Section: utils
+Priority: optional
+Maintainer: weizhixiang <weizhixiang@hygon.cn>
+Build-Depends: debhelper-compat (= 13), python3 (>= 3.9), tzdata
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: lanxin-tip
+Architecture: all
+Depends: ${misc:Depends}, python3 (>= 3.9), systemd, tzdata, ca-certificates
+Recommends: libpam-systemd
+Description: scheduled Lanxin reminders and AI desktop development bulletin
+ Configures persistent systemd user timers for team reminders and an
+ RSS and Atom bulletin. The optional Codex CLI can provide summaries
+ in Chinese. If unavailable, the bulletin lists headlines and links.
+ .
+ Webhook and signing settings are configured separately by each user.

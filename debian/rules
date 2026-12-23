@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_configure override_dh_auto_clean:
+	:
+
+override_dh_auto_build:
+	python3 -I -c 'import pathlib, py_compile, tempfile; tmp = tempfile.TemporaryDirectory(); [py_compile.compile(str(p), tmp.name + "/" + p.name + "c", doraise=True) for p in [pathlib.Path("setup_tip.py"), *pathlib.Path("src").glob("*.py")]]'
+
+override_dh_auto_test:
+ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
+	python3 -I tests/check.py
+	python3 -I tests/recovery.py
+	@if [ "$$(id -u)" != 0 ]; then python3 -I tests/install.py; else echo 'User installation tests require a non-root account'; fi
+endif

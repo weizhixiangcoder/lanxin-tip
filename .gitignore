@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+webhook
+secret
+credentials/
+*.log
+*.tar.gz
+*.tmp
+.DS_Store

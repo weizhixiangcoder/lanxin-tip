@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 512 512">
+<title>桌面团队 · 提醒机器人</title>
+<defs>
+  <radialGradient id="bg" cx=".32" cy=".1" r="1.02"><stop stop-color="#619eff"/><stop offset=".53" stop-color="#3468fb"/><stop offset="1" stop-color="#242fc6"/></radialGradient>
+  <linearGradient id="steel" x2=".28" y2="1"><stop stop-color="#5da8ff"/><stop offset=".48" stop-color="#2260df"/><stop offset="1" stop-color="#10297b"/></linearGradient>
+  <linearGradient id="rim" x2=".25" y2="1"><stop stop-color="#fafcff"/><stop offset=".58" stop-color="#e7f6ff"/><stop offset=".95" stop-color="#9abef8"/><stop offset="1" stop-color="#83a9ee"/></linearGradient>
+  <radialGradient id="shell" cx=".32" cy=".14" r=".94"><stop stop-color="#fff"/><stop offset=".59" stop-color="#f6fcff"/><stop offset=".89" stop-color="#d5e8ff"/><stop offset="1" stop-color="#afcffd"/></radialGradient>
+  <linearGradient id="glass" x1=".23" x2=".7" y2="1"><stop stop-color="#183c77"/><stop offset=".4" stop-color="#0b1c48"/><stop offset=".74" stop-color="#091b40"/><stop offset="1" stop-color="#11356a"/></linearGradient>
+  <linearGradient id="reflection" x2=".9" y2=".55"><stop stop-color="#96eaff" stop-opacity=".32"/><stop offset="1" stop-color="#6595ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="socket" x2=".55" y2="1"><stop stop-color="#7298d8"/><stop offset=".6" stop-color="#c6dbfa"/><stop offset="1" stop-color="white"/></linearGradient>
+  <linearGradient id="light" x2="0" y2="1"><stop stop-color="#ceffff"/><stop offset=".34" stop-color="#69fff5"/><stop offset="1" stop-color="#1ddafa"/></linearGradient>
+  <linearGradient id="body" x1=".48" x2=".55" y2="1"><stop stop-color="#5185de"/><stop offset=".32" stop-color="#aacaff"/><stop offset=".64" stop-color="#f3fbff"/><stop offset="1" stop-color="#c6e5ff"/></linearGradient>
+  <radialGradient id="bell" cx=".28" cy=".23" r=".82"><stop stop-color="#fff895"/><stop offset=".43" stop-color="#ffda39"/><stop offset=".76" stop-color="#ffad11"/><stop offset="1" stop-color="#fb6c18"/></radialGradient>
+  <linearGradient id="lip" x2="0" y2="1"><stop stop-color="#fff3a8"/><stop offset=".38" stop-color="#ffd033"/><stop offset="1" stop-color="#ff9215"/></linearGradient>
+  <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="6"/></filter>
+  <g id="ear">
+    <rect x="48" y="191" width="64" height="119" rx="31" fill="#102868"/>
+    <rect x="52" y="194" width="56" height="108" rx="27" fill="url(#steel)"/>
+    <path d="M77 200Q56 203 56 227V268Q56 287 76 292" fill="none" stroke="#6bdfff" stroke-width="7" stroke-linecap="round"/>
+    <rect x="68" y="201" width="33" height="96" rx="15" fill="#112e89"/>
+  </g>
+  <g id="eyes">
+    <rect x="165" y="213" width="36" height="64" rx="18"/>
+    <rect x="311" y="213" width="36" height="64" rx="18"/>
+  </g>
+  <path id="smile" d="M233 282 C243 301 269 301 279 282" fill="none" stroke-linecap="round" stroke-width="12"/>
+  <path id="case" d="M256 113C378 113 396 117 418 148C436 173 437 202 437 245C437 301 434 321 416 345C396 371 361 377 256 377C151 377 116 371 96 345C78 321 75 301 75 245C75 202 76 173 94 148C116 117 134 113 256 113Z"/>
+  <path id="screen" d="M256 165C347 165 375 165 393 187C405 201 406 220 406 251C406 282 404 299 391 316C373 338 346 341 256 341C166 341 139 338 121 316C108 299 106 282 106 251C106 220 107 201 119 187C137 165 165 165 256 165Z"/>
+  <path id="spark" d="M0-21Q2-3 17 0Q2 3 0 21Q-2 3-17 0Q-2-3 0-21" fill="#fff"/>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<use xlink:href="#spark" transform="translate(78 116) scale(.86)"/>
+<use xlink:href="#spark" transform="translate(437 361) scale(1.05)"/>
+<use xlink:href="#spark" transform="translate(465 332) scale(.47)"/>
+<!-- Shoulders and code badge -->
+<path d="M55 520Q54 436 112 413Q147 400 169 431L167 520M457 520Q458 436 400 413Q365 400 343 431L345 520" fill="url(#steel)" stroke="#0d256a" stroke-width="7"/>
+<path d="M69 494Q78 425 126 427M443 494Q434 425 386 427" fill="none" stroke="#82d5ff" stroke-width="8" stroke-linecap="round"/>
+<path d="M114 525Q109 450 146 415Q179 382 256 382Q333 382 366 415Q403 450 398 525" fill="url(#body)" stroke="#122f77" stroke-width="7"/>
+<path d="M124 514Q122 445 161 419M388 514Q390 445 351 419" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="7"/>
+<rect x="185" y="344" width="142" height="61" rx="30" fill="#163670" stroke="#80acfa" stroke-width="6"/>
+<g stroke="#2452ca" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M224 430L201 449L224 468M288 430L311 449L288 468M265 424L247 474"/>
+</g>
+<g transform="rotate(-6 256 245)">
+  <use xlink:href="#ear"/><use xlink:href="#ear" transform="translate(512) scale(-1 1)"/>
+  <!-- Notification bell -->
+  <g fill="none" stroke="#fff5a5" stroke-width="8" stroke-linecap="round">
+    <path d="M191 90Q184 74 194 59M170 87Q165 67 175 50M321 90Q328 74 318 59M342 87Q347 67 337 50"/>
+  </g>
+  <circle cx="256" cy="43" r="13" fill="#ffae24" stroke="#152e77" stroke-width="6"/>
+  <circle cx="253" cy="41" r="5" fill="#fff68f"/>
+  <path d="M210 107Q220 98 220 80A36 36 0 0 1 292 80Q292 98 302 107Z" fill="url(#bell)" stroke="#162f72" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M230 78Q232 62 247 56" fill="none" stroke="#ffffce" stroke-width="7" stroke-linecap="round"/>
+  <rect x="204" y="100" width="104" height="24" rx="12" fill="url(#lip)" stroke="#182e73" stroke-width="6"/>
+  <use xlink:href="#case" y="9" fill="#133191" stroke="#0c225c" stroke-width="9"/>
+  <use xlink:href="#case" fill="url(#rim)" stroke="#122c6a" stroke-width="6"/>
+  <use xlink:href="#case" transform="translate(7 10) scale(.97 .93)" fill="url(#shell)"/>
+  <path d="M90 191Q96 143 129 132Q154 123 239 123" fill="none" stroke="white" stroke-width="7" stroke-linecap="round"/>
+  <g>
+    <circle cx="151" cy="143" r="8" fill="#ff7251"/><circle cx="176" cy="143" r="8" fill="#ffbd19"/><circle cx="201" cy="143" r="8" fill="#17c6a0"/>
+    <rect x="321" y="139" width="43" height="8" rx="4" fill="#9bbbec"/>
+  </g>
+  <use xlink:href="#screen" fill="url(#glass)" stroke="url(#socket)" stroke-width="13"/>
+  <use xlink:href="#screen" fill="url(#glass)" stroke="#091a42" stroke-width="5"/>
+  <path d="M114 240Q112 192 142 181Q160 173 247 174L194 221Q147 227 114 257Z" fill="url(#reflection)"/>
+  <path d="M134 316Q155 334 230 332" fill="none" stroke="#4272c4" stroke-opacity=".54" stroke-width="4" stroke-linecap="round"/>
+  <g filter="url(#blur)" opacity=".64"><use xlink:href="#eyes" fill="#0bfaff"/><use xlink:href="#smile" stroke="#0bfaff"/></g>
+  <use xlink:href="#eyes" fill="url(#light)"/><use xlink:href="#smile" stroke="#6efff4"/>
+  <g fill="#ff9698"><rect x="144" y="284" width="30" height="10" rx="5"/><rect x="338" y="284" width="30" height="10" rx="5"/></g>
+</g>
+</svg>

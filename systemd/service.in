@@ -1,0 +1,12 @@
+# Managed by lanxin-tip
+[Unit]
+Description=Lanxin Tip - {job}
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I "%h/.local/share/lanxin-tip/scheduled.py" {job}
+TimeoutStartSec={timeout}
+NoNewPrivileges=yes
+UMask=0077
+RestartForceExitStatus=75
+RestartSec=90s

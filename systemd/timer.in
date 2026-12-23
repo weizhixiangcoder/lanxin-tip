@@ -1,0 +1,12 @@
+# Managed by lanxin-tip
+[Unit]
+Description=Lanxin Tip - {job} at {clock} Beijing time
+
+[Timer]
+OnCalendar={calendar} Asia/Shanghai
+AccuracySec=1s
+Persistent=true
+OnStartupSec=90s
+
+[Install]
+WantedBy=timers.target

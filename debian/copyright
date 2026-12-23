@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: lanxin-tip
+Source: Local lanxin-tip project
+
+Files: *
+Copyright: 2026 lanxin-tip contributors
+License: unspecified
+ No redistribution license was supplied for this local project.
+ Obtain permission from the rights holder before redistribution.

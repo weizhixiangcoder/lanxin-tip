@@ -1,0 +1,8 @@
+debian/bin/lanxin-tip usr/bin
+setup_tip.py usr/share/lanxin-tip
+src/*.py usr/share/lanxin-tip/src
+config/feeds.tsv usr/share/lanxin-tip/config
+config/schedule.json usr/share/lanxin-tip/config
+systemd/*.in usr/share/lanxin-tip/systemd
+assets/*.png usr/share/lanxin-tip/assets
+assets/avatar.svg usr/share/lanxin-tip/assets

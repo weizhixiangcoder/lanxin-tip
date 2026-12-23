@@ -1,0 +1,47 @@
+.TH LANXIN-TIP 1 "23 December 2026" "lanxin-tip 0.1.0" "User Commands"
+.SH NAME
+lanxin-tip \- install and manage Lanxin reminder user services
+.SH SYNOPSIS
+.B lanxin-tip
+.RI [ options ]
+.SH DESCRIPTION
+The Debian package installs the lanxin-tip user setup command. Run the installer as the
+non-root user that should own the Lanxin Webhook credentials and user systemd
+timers. The installer enables six persistent user timers for the AI desktop
+development bulletin, water reminders, weekly report and weekly meeting.
+.SH OPTIONS
+.TP
+.B \-\-check
+Check Python, systemd user units, time configuration and naming conflicts
+without installing or sending a message.
+.TP
+.B \-\-credentials-dir DIRECTORY
+Read the files
+.B webhook
+and
+.B secret
+from a directory outside the project. Both files must contain one value and
+should have restrictive permissions.
+.TP
+.B \-\-login-only
+Install user tasks without changing the user's Linger setting.
+.TP
+.B \-\-uninstall
+Remove tasks and installed user files managed by lanxin-tip. Credentials,
+subscriptions, history and Linger are preserved.
+.SH FILES
+.I ~/.config/lanxin-tip/
+.br
+.I ~/.local/share/lanxin-tip/
+.br
+.I ~/.local/state/lanxin-reminders/
+.SH NOTES
+Run
+.B lanxin-tip \-\-uninstall
+before removing the Debian package to stop the account's installed timers.
+The package does not run the user installer from maintainer scripts. This
+avoids placing a user's Webhook secret in a root-owned package transaction and
+allows each desktop user to choose its own user systemd session.
+.SH SEE ALSO
+.BR systemctl (1),
+.BR systemd.timer (5)

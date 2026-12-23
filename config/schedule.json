@@ -1,0 +1,38 @@
+{
+  "brief-collect": {
+    "time": "08:45",
+    "until": "09:00",
+    "weekday": null,
+    "message": null
+  },
+  "brief-publish": {
+    "time": "09:00",
+    "until": "12:00",
+    "weekday": null,
+    "message": null
+  },
+  "water-1030": {
+    "time": "10:30",
+    "until": "15:30",
+    "weekday": null,
+    "message": "【提醒】别忘记喝水"
+  },
+  "water-1530": {
+    "time": "15:30",
+    "until": "24:00",
+    "weekday": null,
+    "message": "【提醒】别忘记喝水"
+  },
+  "weekly": {
+    "time": "10:00",
+    "until": "24:00",
+    "weekday": 2,
+    "message": "【提醒】今天别忘记写周报"
+  },
+  "weekly-meeting": {
+    "time": "17:00",
+    "until": "24:00",
+    "weekday": 2,
+    "message": "【提醒】别忘记今晚开周会"
+  }
+}

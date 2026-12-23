@@ -1,0 +1,6 @@
+lanxin-tip (0.1.0) unstable; urgency=medium
+
+  * Initial native package for the Lanxin desktop team reminders.
+  * Install the per-user setup command, templates and documentation.
+
+ -- weizhixiang <weizhixiang@hygon.cn>  Wed, 23 Dec 2026 11:14:27 +0800
